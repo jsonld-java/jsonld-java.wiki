@@ -39,7 +39,7 @@ Check if the new tag is already propagated into the remote repository:
 ## Uploading to Sonatype
 `mvn clean deploy -Psonatype-oss-release`  
 Log into `https://oss.sonatype.org/`, check the Staging Repositories when it's finished,  
-and release it by clicking *close* thus release it to maven central.
+and release it to maven central by clicking *close* .
 
 ## Bump to next development version
 Increase the `PATCH` number and append "-SNAPSHOT" in `core/pom.xml` and `pom.xml`.  
