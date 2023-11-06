@@ -21,7 +21,7 @@ We use semantic versioning like in `MAJOR.MINOR.PATCH`, where we increment:
     > Signed-off-by: $yourIdentity
 
 ## Commit: Release
-Remove the "SNAPSHOT" from `pom.xml` and `core/pom.xml`.  
+Remove the "SNAPSHOT" from `pom.xml` and `core/pom.xml` and do a signed commit. 
 This last commit of the new release shall be tagged (note the `v` prefix) and also signed:  
 `git tag -s v${MAJOR.MINOR.PATCH}` with the commit message:
 
